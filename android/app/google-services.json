@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "171162099399",
+    "project_id": "vcoffee-fc9aa",
+    "storage_bucket": "vcoffee-fc9aa.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:171162099399:android:81538e46fd34fe517f28e2",
+        "android_client_info": {
+          "package_name": "com.example.coffee_shop_v"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCd7-ZXEQFH9ytiwBuEUnbXngrbweVbcuY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

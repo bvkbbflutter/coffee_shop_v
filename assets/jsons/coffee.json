@@ -1,0 +1,9 @@
+{
+    "coffee": [
+        {
+            "name": "Black Coffee",
+            "price": "2.23",
+            "image": "assets/images/black_coffee.jpg"
+        }
+    ]
+}
